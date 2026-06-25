@@ -1,0 +1,32 @@
+<svg width="900" height="640" viewBox="0 0 900 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">CampusFlow automation diagram</title>
+  <desc id="desc">Student input flows into AI and n8n, then reaches WhatsApp and Google Calendar.</desc>
+  <rect width="900" height="640" rx="28" fill="#FFF8E8"/>
+  <rect x="54" y="58" width="792" height="524" rx="24" fill="#FFFFFF" stroke="#D8D0BD" stroke-width="3"/>
+  <rect x="94" y="102" width="220" height="148" rx="18" fill="#DFF3E4"/>
+  <rect x="94" y="290" width="220" height="148" rx="18" fill="#E0ECFF"/>
+  <rect x="372" y="196" width="162" height="148" rx="18" fill="#17211B"/>
+  <rect x="592" y="102" width="214" height="148" rx="18" fill="#FFF0C2"/>
+  <rect x="592" y="290" width="214" height="148" rx="18" fill="#FDE2E2"/>
+  <path d="M314 176H372" stroke="#17211B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M314 364H342C358.569 364 372 350.569 372 334V304" stroke="#17211B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M534 234H592" stroke="#17211B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M534 306H558C576.778 306 592 321.222 592 340V364" stroke="#17211B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="204" cy="150" r="24" fill="#14532D"/>
+  <circle cx="204" cy="338" r="24" fill="#1D4ED8"/>
+  <circle cx="453" cy="244" r="26" fill="#8DF0A7"/>
+  <circle cx="699" cy="150" r="24" fill="#854D0E"/>
+  <circle cx="699" cy="338" r="24" fill="#991B1B"/>
+  <text x="204" y="188" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#17211B">Student</text>
+  <text x="204" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#4F5D54">forms and tasks</text>
+  <text x="204" y="376" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#17211B">AI</text>
+  <text x="204" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#4F5D54">tips and summary</text>
+  <text x="453" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">n8n</text>
+  <text x="453" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#C8F7D4">workflow hub</text>
+  <text x="699" y="188" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#17211B">WhatsApp</text>
+  <text x="699" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#4F5D54">real phone proof</text>
+  <text x="699" y="376" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#17211B">Calendar</text>
+  <text x="699" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#4F5D54">event created</text>
+  <rect x="150" y="486" width="600" height="44" rx="12" fill="#17211B"/>
+  <text x="450" y="516" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Simple path: collect details - trigger automation - show proof</text>
+</svg>
